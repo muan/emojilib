@@ -374,6 +374,7 @@
     "sign"
   ],
   "🤗": [
+    "smiling face with open hands",
     "hugging_face",
     "face",
     "smile",
@@ -687,6 +688,7 @@
     "uneven"
   ],
   "😵": [
+    "face with crossed-out eyes",
     "dizzy_face",
     "spent",
     "unconscious",
@@ -1045,6 +1047,7 @@
     "won"
   ],
   "😡": [
+    "enraged face",
     "pouting_face",
     "angry",
     "mad",
@@ -2372,6 +2375,7 @@
     "men"
   ],
   "🧔": [
+    "person beard",
     "man_beard",
     "person",
     "bewhiskered",
@@ -3659,6 +3663,7 @@
     "women"
   ],
   "👲": [
+    "person with skullcap",
     "man_with_skullcap",
     "male",
     "boy",
@@ -3679,6 +3684,7 @@
     "tichel"
   ],
   "🤵": [
+    "person in tuxedo",
     "man_in_tuxedo",
     "couple",
     "marriage",
@@ -3690,6 +3696,7 @@
     "suit"
   ],
   "👰": [
+    "person with veil",
     "bride_with_veil",
     "couple",
     "marriage",
@@ -4154,12 +4161,14 @@
     "women"
   ],
   "🧑‍🦯": [
+    "person with white cane",
     "person_with_probing_cane",
     "blind",
     "accessibility",
     "white"
   ],
   "👨‍🦯": [
+    "man with white cane",
     "man_with_probing_cane",
     "blind",
     "accessibility",
@@ -4168,6 +4177,7 @@
     "white"
   ],
   "👩‍🦯": [
+    "woman with white cane",
     "woman_with_probing_cane",
     "blind",
     "accessibility",
@@ -4276,6 +4286,7 @@
     "men"
   ],
   "🕴️": [
+    "person in suit levitating",
     "man_in_suit_levitating",
     "suit",
     "business",
@@ -10332,12 +10343,12 @@
     "rock"
   ],
   "🎯": [
+    "bullseye",
     "direct_hit",
     "game",
     "play",
     "bar",
     "target",
-    "bullseye",
     "activity",
     "archery",
     "bull",
@@ -12434,6 +12445,7 @@
     "weapon"
   ],
   "🔫": [
+    "water pistol",
     "pistol",
     "violence",
     "weapon",
@@ -12505,6 +12517,7 @@
     "zodiac"
   ],
   "🦯": [
+    "white cane",
     "probing_cane",
     "accessibility",
     "blind",
@@ -14022,12 +14035,12 @@
     "heavy"
   ],
   "✖️": [
+    "multiply",
     "multiplication_sign",
     "math",
     "calculation",
     "cancel",
     "heavy",
-    "multiply",
     "symbol",
     "x"
   ],
@@ -14053,6 +14066,7 @@
     "squared"
   ],
   "➕": [
+    "plus",
     "plus_sign",
     "math",
     "calculation",
@@ -14064,6 +14078,7 @@
     "add"
   ],
   "➖": [
+    "minus",
     "minus_sign",
     "math",
     "calculation",
@@ -14074,8 +14089,8 @@
     "remove"
   ],
   "➗": [
-    "division_sign",
     "divide",
+    "division_sign",
     "math",
     "calculation",
     "heavy",
@@ -14148,6 +14163,7 @@
     "red"
   ],
   "❓": [
+    "red question mark",
     "question_mark",
     "doubt",
     "confused",
@@ -14179,6 +14195,7 @@
     "outlined"
   ],
   "❗": [
+    "red exclamation mark",
     "exclamation_mark",
     "heavy_exclamation_mark",
     "danger",
@@ -14228,7 +14245,7 @@
     "tm"
   ],
   "#️⃣": [
-    "keycap_",
+    "keycap #",
     "symbol",
     "blue-square",
     "twitter",
@@ -14241,7 +14258,7 @@
     "sign"
   ],
   "*️⃣": [
-    "keycap_",
+    "keycap *",
     "star",
     "keycap",
     "asterisk"
@@ -17598,6 +17615,7 @@
     "tongan flag"
   ],
   "🇹🇷": [
+    "flag Türkiye",
     "flag_turkey",
     "turkey",
     "flag",
