@@ -2,6 +2,7 @@ const fs = require('fs')
 const test = require('tape')
 const files = fs.readdirSync('dist')
 const expectedKeys = require('unicode-emoji-json/data-ordered-emoji.json')
+const {hasCurrentName} = require('./names')
 
 for (const path of files) {
   if (!path.endsWith('.json')) continue
@@ -20,6 +21,8 @@ for (const path of files) {
       }
     }
     t.ok(notFound.length === 0, `expected all keywords found, ${notFound.join(', ') || 'none'} were missing.`)
+    const outdated = containedKeys.filter(key => !hasCurrentName(key, content[key]))
+    t.ok(outdated.length === 0, `expected all names to be current, ${outdated.join(', ') || 'none'} were not.`)
     t.end()
   })
 }

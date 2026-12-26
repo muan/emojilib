@@ -2,9 +2,11 @@ const fs = require('fs')
 const files = fs.readdirSync('dist')
 const data = require('unicode-emoji-json')
 const promptly = require('promptly')
+const {hasCurrentName, withCurrentName} = require('./names')
 
 async function upgrade() {
   for (const path of files) {
+    if (!path.endsWith('.json')) continue
     const fullPath = `dist/${path}`
     console.log(`checking ${fullPath}`)
     const content = require(`../${fullPath}`)
@@ -18,6 +20,15 @@ async function upgrade() {
         fs.writeFileSync(`./${fullPath}`, JSON.stringify(content, null, 2))
       }
     }
+
+    const outdated = Object.keys(content).filter(key => !hasCurrentName(key, content[key]))
+    for (const key of outdated) {
+      const [oldName] = content[key]
+      content[key] = withCurrentName(key, content[key])
+      console.log(`[renamed] ${key}: ${oldName} -> ${content[key][0]}`)
+    }
+    if (outdated.length > 0) fs.writeFileSync(`./${fullPath}`, `${JSON.stringify(content, null, 2)}\n`)
+
     if (notFound.length > 0) console.log(`added ${notFound.length}: ${notFound.join(', ')}.`)
   }
 }
